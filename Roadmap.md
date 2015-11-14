@@ -17,6 +17,8 @@ Welcome to the **SEAN.JS** Roadmap!
 * Express Routes
 * Express Test
 
+## Admin Module
+
 ## Grunt
 
 * grunt test:server
@@ -26,6 +28,6 @@ Welcome to the **SEAN.JS** Roadmap!
 
 ## Development and deployment With Docker
 
-## One-Click Install Apps on DigitalOcean
+## One-Click Install Apps on [DigitalOcean](https://www.digitalocean.com/features/one-click-apps/)
 
-## Admin Module
+## A version for [Angular 2](https://angular.io/)
