@@ -6,6 +6,8 @@ Welcome to the **SEAN.JS** Roadmap!
 
 #### Yeoman generator
 
+* ~~Select the database dialect~~
+
 * CRUD Module
 * AngularJS Module
 * AngularJS Route
@@ -25,16 +27,16 @@ Welcome to the **SEAN.JS** Roadmap!
 
 **Grunt**
 
-* grunt test:server
-* grunt test:client
+* ~~grunt test:server~~
+* ~~grunt test:client~~
 
 **Gulp**
 
 **Development and deployment With Docker**
 
-**Heroku deploymen**
+~~**Heroku deployment**~~
 
-**One-Click Install Apps on [DigitalOcean](https://www.digitalocean.com/features/one-click-apps/)**
+**One-Click Install Apps on [DigitalOcean](https://digitalocean.uservoice.com/forums/136585-digitalocean/suggestions/10749723-add-sean-js-to-one-click-apps)**
 
 **A version for [Angular 2](https://angular.io/)**
 
